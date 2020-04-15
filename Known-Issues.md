@@ -42,7 +42,3 @@
 - Gallery filter does not support quote-delimited values*
 
 \* *at the moment, it is impossible to specify values with & and | characters in them (e.g., `group:x & y | z`)*
-
-## Gallery sorting
-
-- It seems that after sorting by metadata (e.g., by artist), then sorting back to None doesn't work
