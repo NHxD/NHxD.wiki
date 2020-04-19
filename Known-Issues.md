@@ -17,6 +17,7 @@
 - Page download progress does not display `downloaded size / total size`
 - Title parser is not able to parse malformed titles
 - Some thumbnails fail to render in the download page (for some galleries, nhentai misreports jpegs as pngs, confusing the webbrowser)
+- Loading animation is not always animated in Windows 10. Updating Edge can fix this issue.
 
 ## Controls
 
