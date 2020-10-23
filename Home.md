@@ -8,6 +8,7 @@ Welcome to the NHxD wiki!
 ## References
 
 - [[User Preferences|User-Preferences]]
+- [[Command Line|Command-Line]]
 - [[Shortcuts|Shortcuts]]
 - [[Search Query|Search-Query]]
 - [[Gallery Filter|Gallery-Filter]]
