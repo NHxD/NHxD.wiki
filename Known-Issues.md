@@ -32,7 +32,6 @@
 ### Tree views
 
 - Bookmark and Browsing tree view collapsed state are not correctly saved & restored
-- Bookmark folders and items cannot be moved nor duplicated
 
 ### Web browsers
 
