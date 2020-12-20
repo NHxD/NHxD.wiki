@@ -8,7 +8,7 @@ If you use [Calibre](http://calibre-ebook.com/) for managing your galleries, you
 {
     "pathFormatter": {
         "enabled": true,
-        "archive": "{@CachePath}/{Title.Pretty:Uri.SanitizeFileName} - {Artists}{FileExt}",
+        "archive": "{@CachePath}/{Metadata.Title.Pretty:Uri.SanitizeFileName} - {Metadata.Artists:Uri.SanitizeFileName}{FileExt}",
     }
 }
 ```
