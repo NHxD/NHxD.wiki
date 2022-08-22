@@ -4,6 +4,8 @@ Welcome to the NHxD wiki!
 
 - [[Download Latest Release|Download-Latest-Release]]
 - [[Portable Installation|Portable-Installation]]
+- [[Cookies|Cookies]]
+- [[Metadata Cache|Metadata-Cache]]
 
 ## References
 
